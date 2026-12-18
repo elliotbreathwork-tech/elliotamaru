@@ -46,7 +46,7 @@
 <h1>Breathwork face à la mer, à Malmousque</h1>
 <p class="answer">Lundi 21 décembre, de 12 h 30 à 14 h, je guide une séance de breathwork en plein air, devant la mer, à Malmousque. 25 € la place.</p>
 <p class="lead prose">Une date pour l'instant. Si elle te plaît, on en refera.</p>
-<ul class="facts"><li><b>21 décembre, 12 h 30</b>Date</li><li><b>25 €</b>Tarif</li><li><b>1 h 30</b>Durée</li><li><b>Malmousque, Marseille 7e</b>Lieu</li></ul>
+<ul class="facts"><li><b>21 décembre, 12 h 30</b>Date</li><li><b>25 €</b>Tarif</li><li><b>1 h 30</b>Durée</li><li><b>Malmousque, Marseille 7e</b>Lieu</li><li class="seats" data-seats="popup-malmousque" data-date="2026-12-21" data-time="12:30" hidden><b></b>Places libres</li></ul><script>(function(){var li=document.querySelector("[data-seats]");if(!li)return;var c={};try{c=JSON.parse(document.getElementById("ea-cfg").textContent).booking||{}}catch(e){}if(!c.api)return;var ev=(c.events||[]).filter(function(x){return x.id===li.dataset.seats})[0],cap=ev?ev.capacity:0,d=li.dataset.date;fetch(c.api+"?"+new URLSearchParams({a:"slots",e:li.dataset.seats,from:d,to:d}),{credentials:"omit",referrerPolicy:"no-referrer",cache:"no-store"}).then(function(r){return r.json()}).then(function(r){if(!r||!r.ok||r.closed)return;var s=(r.days[d]||[]).filter(function(x){return x[0]===li.dataset.time})[0],n=s?s[1]:0;li.querySelector("b").textContent=n>0?(cap?n+" sur "+cap:String(n)):"Complet";li.hidden=false}).catch(function(){})})()</script>
 <div class="btns"><a class="btn" href="#reserver">Réserver ma place</a></div></div>
 
 </div></section>
